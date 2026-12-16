@@ -1,0 +1,9 @@
+{
+    "parent": "item/generated",
+    "textures": {
+        "layer0": "bundlemod:item/bundle"
+    },
+    "overrides": [
+        {"predicate": {"bundlemod:filled": 1}, "model": "bundlemod:item/bundle_filled"}
+    ]
+}

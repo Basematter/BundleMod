@@ -1,0 +1,7 @@
+{
+    "item.bundlemod.bundle": "Bundle",
+    "item.minecraft.bundle.fullness": "%s/%s",
+    "itemGroup.bundlemod": "Bundle Mod",
+    "itemGroup.tools": "Tools & Utilities",
+    "tooltip.bundlemod.tools_and_utilities": "Tools & Utilities"
+}

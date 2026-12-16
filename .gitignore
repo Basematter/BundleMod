@@ -1,0 +1,22 @@
+# Gradle / builds
+.gradle/
+build/
+out/
+!**/src/**/out/
+
+# Run directories (worlds, logs, mods, eula, etc.)
+run/
+**/run/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS / misc
+Thumbs.db
+.DS_Store
+*.log
